@@ -1,0 +1,3 @@
+# CreatorWise AI — Team Hackers
+A browser-based proof of concept for the EnCode Spend It Right challenge. Open index.html or use any static web server. All creators, views, topic growth and risk scores are synthetic; the model outputs are demonstration estimates, not trained predictions. The optimizer enumerates feasible integer allocations and respects the sample budget, at least four creators, maximum three posts each, 35% per creator and at most two mega creators. The “Ask” feature is rule based, not an LLM. The rate card follows the competition brief.
+Production next steps: collect and license 300+ creators and 12,000+ posts, train and evaluate the forecasting and anomaly detection models, calibrate prediction intervals and integrate a grounded LLM.
